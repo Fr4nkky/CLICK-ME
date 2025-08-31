@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>test</title>
+  <style>
+    body {
+      background-color: #ffc0cb; /* soft pink */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    a {
+      text-decoration: none; /* remove underline */
+    }
+
+    .box {
+      background-color: white;
+      width: 90%;
+      max-width: 600px;
+      padding: 20px 15px; /* extra bottom padding for space */
+      border-radius:  15px;
+      box-shadow:0 6px 16px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      color: #333;
+      display: block; /* whole area clickable */
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .box p {
+      font-size: clamp(16px, 2vw, 22px);
+      margin: 0;
+    }
+
+    .signature {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #777;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Clickable Box -->
+  <a href="https://fr4nkky.github.io/index.html/" target="_blank">
+    <div class="box">
+      <p>CLICK ME</p>
+      <div class="signature">made by Fr4nkky_.</div>
+    </div>
+  </a>
+</body>
+</html>
